@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+python-dotenv
+streamlit
+google-genai
+pandas
+plotly
+openai
+# Képgeneráló SDK-k (választás szerint):
+# openai
+# replicate
+# pinterest-api

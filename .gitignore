@@ -1,0 +1,32 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+*.key
+*.pem
+*.token
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Temporary Generated Images
+*.png
+*.jpg
+*.jpeg
+!assets/*.png
+!assets/*.jpg
+
+# User History & Data
+.history/
+*.csv
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
